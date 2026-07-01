@@ -1,0 +1,6 @@
+{
+  "name": "Часы Хаоса",
+  "description": "Интерактивная визуальная новелла 'История Сербской леди 2: Часы Хаоса'",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
